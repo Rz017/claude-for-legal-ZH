@@ -1,0 +1,17 @@
+{
+  "name": "claude-for-legal-ZH",
+  "install": "python3 -m pip install --upgrade PyYAML jsonschema",
+  "terminals": [
+    {
+      "name": "docs-site",
+      "command": "cd docs && python3 -m http.server 8080 --bind 0.0.0.0",
+      "description": "Serves the docs/ landing page (docs/index.html) at http://localhost:8080 for local preview."
+    }
+  ],
+  "ports": [
+    {
+      "name": "docs",
+      "port": 8080
+    }
+  ]
+}
